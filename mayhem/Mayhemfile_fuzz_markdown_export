@@ -1,0 +1,8 @@
+project: savantenvs/TurboOCR
+target: fuzz_markdown_export
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+cmds:
+  - cmd: /mayhem/fuzz_markdown_export
+    libfuzzer: true
+    timeout: 10

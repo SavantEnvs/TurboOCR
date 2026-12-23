@@ -1,0 +1,9 @@
+project: savantenvs/TurboOCR
+target: fuzz_table_html
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_table_html/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_table_html
+    libfuzzer: true
+    timeout: 10

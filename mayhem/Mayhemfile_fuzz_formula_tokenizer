@@ -1,0 +1,9 @@
+project: savantenvs/TurboOCR
+target: fuzz_formula_tokenizer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_formula_tokenizer/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_formula_tokenizer
+    libfuzzer: true
+    timeout: 10

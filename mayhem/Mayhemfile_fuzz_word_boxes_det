@@ -1,0 +1,8 @@
+project: savantenvs/TurboOCR
+target: fuzz_word_boxes_det
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+cmds:
+  - cmd: /mayhem/fuzz_word_boxes_det
+    libfuzzer: true
+    timeout: 10

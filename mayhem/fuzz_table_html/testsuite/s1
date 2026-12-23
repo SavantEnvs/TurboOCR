@@ -1,0 +1,1 @@
+<table><tr><td colspan="2">a</td><th rowspan=3>b</th></tr><script>alert(1)</script><td onclick="x">c</TD></table>

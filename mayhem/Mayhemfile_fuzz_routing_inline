@@ -1,0 +1,9 @@
+project: savantenvs/TurboOCR
+target: fuzz_routing_inline
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_routing_inline/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_routing_inline
+    libfuzzer: true
+    timeout: 10
